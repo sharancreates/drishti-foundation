@@ -1,0 +1,44 @@
+{
+  "name": "second-read",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "eslint src tests",
+    "lint:design": "node scripts/lint-design.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "data": "python scripts/generate_data.py && python scripts/validate_data.py"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible-next": "^5.2.5",
+    "@fontsource/noto-sans-devanagari": "^5.2.5",
+    "idb": "^8.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@playwright/test": "^1.51.1",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.2",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^15.15.0",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.26.1",
+    "vite-plugin-pwa": "^0.21.1",
+    "vitest": "^3.0.9"
+  }
+}

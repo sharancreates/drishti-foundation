@@ -1,0 +1,37 @@
+.findings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+}
+
+.findings-table td {
+  padding: var(--s2) 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: baseline;
+}
+
+.findings-table tr.is-unclear td {
+  border-bottom-style: dashed;
+  border-bottom-color: var(--rule-strong);
+}
+
+.findings-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.findings-name {
+  padding-right: var(--s3);
+}
+
+.findings-prob {
+  color: var(--ink-muted);
+  white-space: nowrap;
+  padding-right: var(--s3);
+}
+
+.findings-call {
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}

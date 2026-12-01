@@ -1,0 +1,122 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 48px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--s4);
+  gap: var(--s4);
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: var(--s5);
+}
+
+.brand-link {
+  font-size: var(--text-heading);
+  line-height: var(--lh-heading);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.topbar-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+}
+
+.topbar-nav a {
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+  text-decoration: none;
+  color: var(--ink-muted);
+  padding: var(--s1) 0;
+  border-bottom: 2px solid transparent;
+}
+
+.topbar-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--ink);
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  background-color: var(--paper);
+}
+
+.lang-switch-btn {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  padding: var(--s1) var(--s3);
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+  min-height: 32px;
+}
+
+.lang-switch-btn.is-active {
+  background-color: var(--ink);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+.synthetic-banner {
+  background-color: var(--paper);
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule-strong);
+  padding: var(--s2) var(--s4);
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+}
+
+.synthetic-banner-icon {
+  flex-shrink: 0;
+  color: var(--ink);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-footer {
+  min-height: 32px;
+  background-color: var(--surface);
+  border-top: 1px solid var(--rule);
+  padding: var(--s1) var(--s4);
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+  color: var(--ink-muted);
+}
+
+.placeholder-page {
+  padding: var(--s6) var(--s4);
+  max-width: 960px;
+}
+
+.placeholder-page h1 {
+  font-size: var(--text-title);
+  line-height: var(--lh-title);
+  margin-bottom: var(--s3);
+}

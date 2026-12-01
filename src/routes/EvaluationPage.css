@@ -1,0 +1,105 @@
+.eval-page {
+  padding: var(--s5) var(--s4) var(--s7);
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.eval-header {
+  border-bottom: 1px solid var(--rule-strong);
+  padding-bottom: var(--s4);
+  margin-bottom: var(--s5);
+}
+
+.eval-header h1 {
+  font-size: var(--text-title);
+  line-height: var(--lh-title);
+  margin-bottom: var(--s2);
+}
+
+.eval-disclaimer {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  font-weight: 600;
+}
+
+.eval-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s6);
+}
+
+.eval-chart-block {
+  background-color: var(--surface);
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
+  padding: var(--s4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.eval-chart-block h2 {
+  font-size: var(--text-heading);
+  line-height: var(--lh-heading);
+}
+
+.eval-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.eval-how-to-read {
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+  color: var(--ink-muted);
+}
+
+@media (max-width: 1279px) {
+  .eval-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.eval-ablation {
+  margin-top: var(--s6);
+  background-color: var(--surface);
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  padding: var(--s4);
+}
+
+.eval-ablation h2 {
+  font-size: var(--text-heading);
+  line-height: var(--lh-heading);
+  margin-bottom: var(--s3);
+}
+
+.eval-ablation-wrap {
+  overflow-x: auto;
+}
+
+.eval-ablation-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+  text-align: left;
+}
+
+.eval-ablation-table th,
+.eval-ablation-table td {
+  padding: var(--s2) var(--s3);
+  border-bottom: 1px solid var(--rule);
+  white-space: nowrap;
+}
+
+.eval-ablation-table th {
+  color: var(--ink-muted);
+  border-bottom-color: var(--rule-strong);
+}
+
+.eval-ablation-table tbody tr:last-child td {
+  border-bottom: 0;
+}

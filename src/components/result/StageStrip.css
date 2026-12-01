@@ -1,0 +1,63 @@
+.stage-strip {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.stage-cols {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s2);
+  align-items: end;
+  height: 92px;
+  padding-top: var(--s2);
+}
+
+.stage-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: var(--s1);
+}
+
+.stage-bar {
+  width: 100%;
+  max-width: 44px;
+  background-color: var(--ink);
+  opacity: 0.85;
+  min-height: 4px;
+}
+
+.stage-numeral {
+  font-size: var(--text-stage);
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.stage-prob {
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--ink-muted);
+}
+
+.stage-bracket-track {
+  position: relative;
+  height: 12px;
+}
+
+.stage-bracket {
+  position: absolute;
+  top: 0;
+  height: 10px;
+  border-bottom: 2px solid var(--ink);
+  border-left: 2px solid var(--ink);
+  border-right: 2px solid var(--ink);
+  transition: left 160ms ease, width 160ms ease;
+}
+
+.stage-sentence {
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+}

@@ -1,0 +1,44 @@
+.uncertainty-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.uncertainty-svg {
+  width: 100%;
+  height: 36px;
+  display: block;
+}
+
+.uncertainty-tick-label {
+  font-size: 13px;
+  fill: var(--ink-muted);
+}
+
+:lang(hi) .uncertainty-tick-label {
+  font-size: 14px;
+}
+
+.uncertainty-legend {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.uncertainty-legend-row {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+}
+
+.uncertainty-swatch {
+  flex-shrink: 0;
+  width: 16px;
+  height: 12px;
+  display: block;
+}

@@ -1,0 +1,110 @@
+.intake-summary-panel {
+  background-color: var(--surface);
+  border-left: 1px solid var(--rule);
+  padding: var(--s5) var(--s4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  overflow-y: auto;
+}
+
+.intake-summary-panel.is-dimmed {
+  opacity: 0.4;
+}
+
+.intake-summary-panel h2 {
+  font-size: var(--text-heading);
+  line-height: var(--lh-heading);
+}
+
+.intake-summary-dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--s2) var(--s3);
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+}
+
+.intake-summary-dl dt {
+  color: var(--ink-muted);
+}
+
+.intake-summary-dl dd {
+  text-align: right;
+}
+
+.intake-linked-item {
+  background-color: var(--amber-wash);
+  border-bottom: 1px solid var(--amber-ink);
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.intake-linked-item.is-active {
+  outline: 2px solid var(--amber-ink);
+  outline-offset: 1px;
+}
+
+.intake-notes-block {
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s3);
+}
+
+.intake-notes-text {
+  font-size: 16px;
+  line-height: 26px;
+  max-width: 68ch;
+}
+
+:lang(hi) .intake-notes-text {
+  line-height: 30px;
+}
+
+.intake-leak-span {
+  border-bottom: 2px dotted var(--alert);
+  background-color: var(--amber-wash);
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.intake-leak-marker {
+  display: inline-block;
+  margin-left: var(--s2);
+  font-size: var(--text-small);
+  color: var(--alert);
+  font-weight: 600;
+}
+
+.leakage-box {
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule-strong);
+  padding: var(--s3) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.leakage-box.is-changed {
+  border-color: var(--alert);
+}
+
+.leakage-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s3);
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+}
+
+.leakage-changed-msg {
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+  color: var(--alert);
+  font-weight: 600;
+}
+
+.leakage-unchanged-msg {
+  font-size: var(--text-data);
+  line-height: var(--lh-data);
+  color: var(--ink-muted);
+}

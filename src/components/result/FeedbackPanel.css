@@ -1,0 +1,60 @@
+.feedback-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.feedback-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.feedback-subform {
+  border-top: 1px solid var(--rule);
+  padding-top: var(--s3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.feedback-subform select,
+.feedback-subform input[type="date"],
+.feedback-subform textarea {
+  min-height: 44px;
+  padding: var(--s2) var(--s3);
+  background-color: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  width: 100%;
+}
+
+.feedback-status {
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.feedback-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2);
+  padding-top: var(--s2);
+  border-top: 1px solid var(--rule);
+  font-size: var(--text-small);
+  line-height: var(--lh-small);
+  color: var(--ink-muted);
+}
+
+.feedback-export-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.feedback-danger-btn {
+  color: var(--alert);
+}

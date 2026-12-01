@@ -1,0 +1,674 @@
+[
+  {
+    "id": "SR-0001",
+    "age": 21,
+    "symptomsShort": "painful periods",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.13,
+      "aleatoric": 0.59,
+      "total": 0.72,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_aleatoric"
+  },
+  {
+    "id": "SR-0002",
+    "age": 38,
+    "symptomsShort": "संबंध में दर्द, शौच में दर्द",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.17,
+      "aleatoric": 0.51,
+      "total": 0.68,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_aleatoric"
+  },
+  {
+    "id": "SR-0003",
+    "age": 33,
+    "symptomsShort": "chronic pelvic pain, cyclical urinary symptoms",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.31,
+      "aleatoric": 0.43,
+      "total": 0.74,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "superficial_subtle"
+  },
+  {
+    "id": "SR-0004",
+    "age": 24,
+    "symptomsShort": "माहवारी में दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.09,
+      "aleatoric": 0.14,
+      "total": 0.23,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "leakage_trap"
+  },
+  {
+    "id": "SR-0005",
+    "age": 23,
+    "symptomsShort": "pain with sex, chronic pelvic pain",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.2,
+      "aleatoric": 0.25,
+      "total": 0.45,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0006",
+    "age": 41,
+    "symptomsShort": "माहवारी में दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.08,
+      "aleatoric": 0.22,
+      "total": 0.3,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "modality_conflict"
+  },
+  {
+    "id": "SR-0007",
+    "age": 39,
+    "symptomsShort": "pain with sex, painful bowel movements",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.1,
+      "aleatoric": 0.13,
+      "total": 0.23,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0008",
+    "age": 22,
+    "symptomsShort": "लगातार श्रोणि दर्द, पेशाब में तकलीफ",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.11,
+      "aleatoric": 0.15,
+      "total": 0.26,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0009",
+    "age": 31,
+    "symptomsShort": "trouble conceiving",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.25,
+      "total": 0.44,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0010",
+    "age": 25,
+    "symptomsShort": "माहवारी में दर्द",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.15,
+      "aleatoric": 0.16,
+      "total": 0.31,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "leakage_trap"
+  },
+  {
+    "id": "SR-0011",
+    "age": 39,
+    "symptomsShort": "painful periods",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.2,
+      "total": 0.39,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0012",
+    "age": 40,
+    "symptomsShort": "संबंध में दर्द, लगातार श्रोणि दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.18,
+      "total": 0.37,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0013",
+    "age": 30,
+    "symptomsShort": "painful periods",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.48,
+      "aleatoric": 0.24,
+      "total": 0.72,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_epistemic"
+  },
+  {
+    "id": "SR-0014",
+    "age": 40,
+    "symptomsShort": "माहवारी में दर्द, लगातार श्रोणि दर्द",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.46,
+      "aleatoric": 0.22,
+      "total": 0.68,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_epistemic"
+  },
+  {
+    "id": "SR-0015",
+    "age": 40,
+    "symptomsShort": "painful periods, cyclical urinary symptoms",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.28,
+      "aleatoric": 0.39,
+      "total": 0.67,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "superficial_subtle"
+  },
+  {
+    "id": "SR-0016",
+    "age": 21,
+    "symptomsShort": "संबंध में दर्द, लगातार श्रोणि दर्द",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.17,
+      "aleatoric": 0.18,
+      "total": 0.35,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0017",
+    "age": 25,
+    "symptomsShort": "chronic pelvic pain",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.55,
+      "total": 0.74,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_aleatoric"
+  },
+  {
+    "id": "SR-0018",
+    "age": 30,
+    "symptomsShort": "हल्के लक्षण",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.2,
+      "aleatoric": 0.17,
+      "total": 0.37,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0019",
+    "age": 36,
+    "symptomsShort": "trouble conceiving",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.1,
+      "aleatoric": 0.22,
+      "total": 0.32,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0020",
+    "age": 27,
+    "symptomsShort": "लगातार श्रोणि दर्द",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.1,
+      "aleatoric": 0.18,
+      "total": 0.28,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "leakage_trap"
+  },
+  {
+    "id": "SR-0021",
+    "age": 41,
+    "symptomsShort": "painful bowel movements",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.1,
+      "aleatoric": 0.26,
+      "total": 0.36,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0022",
+    "age": 21,
+    "symptomsShort": "लगातार श्रोणि दर्द",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.1,
+      "aleatoric": 0.17,
+      "total": 0.27,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0023",
+    "age": 43,
+    "symptomsShort": "cyclical urinary symptoms",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.14,
+      "aleatoric": 0.19,
+      "total": 0.33,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0024",
+    "age": 31,
+    "symptomsShort": "माहवारी में दर्द, संबंध में दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.14,
+      "aleatoric": 0.23,
+      "total": 0.37,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0025",
+    "age": 41,
+    "symptomsShort": "chronic pelvic pain, cyclical urinary symptoms",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.29,
+      "aleatoric": 0.4,
+      "total": 0.69,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "superficial_subtle"
+  },
+  {
+    "id": "SR-0026",
+    "age": 37,
+    "symptomsShort": "गर्भधारण में कठिनाई",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.16,
+      "total": 0.35,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "modality_conflict"
+  },
+  {
+    "id": "SR-0027",
+    "age": 29,
+    "symptomsShort": "painful periods, cyclical urinary symptoms",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.17,
+      "aleatoric": 0.25,
+      "total": 0.42,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "leakage_trap"
+  },
+  {
+    "id": "SR-0028",
+    "age": 32,
+    "symptomsShort": "संबंध में दर्द, शौच में दर्द",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.13,
+      "aleatoric": 0.18,
+      "total": 0.31,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0029",
+    "age": 36,
+    "symptomsShort": "painful periods, chronic pelvic pain",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.54,
+      "aleatoric": 0.24,
+      "total": 0.78,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_epistemic"
+  },
+  {
+    "id": "SR-0030",
+    "age": 41,
+    "symptomsShort": "संबंध में दर्द, गर्भधारण में कठिनाई",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.15,
+      "aleatoric": 0.13,
+      "total": 0.28,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0031",
+    "age": 21,
+    "symptomsShort": "pain with sex, painful bowel movements",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.13,
+      "aleatoric": 0.2,
+      "total": 0.33,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0032",
+    "age": 40,
+    "symptomsShort": "लगातार श्रोणि दर्द, शौच में दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.08,
+      "aleatoric": 0.15,
+      "total": 0.23,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "modality_conflict"
+  },
+  {
+    "id": "SR-0033",
+    "age": 40,
+    "symptomsShort": "chronic pelvic pain",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.09,
+      "aleatoric": 0.17,
+      "total": 0.26,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0034",
+    "age": 23,
+    "symptomsShort": "माहवारी में दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.54,
+      "aleatoric": 0.22,
+      "total": 0.76,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_epistemic"
+  },
+  {
+    "id": "SR-0035",
+    "age": 31,
+    "symptomsShort": "painful periods, pain with sex",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.2,
+      "aleatoric": 0.55,
+      "total": 0.75,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_aleatoric"
+  },
+  {
+    "id": "SR-0036",
+    "age": 39,
+    "symptomsShort": "लगातार श्रोणि दर्द, शौच में दर्द",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.09,
+      "aleatoric": 0.25,
+      "total": 0.34,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0037",
+    "age": 38,
+    "symptomsShort": "painful periods, cyclical urinary symptoms",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.16,
+      "total": 0.35,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0038",
+    "age": 37,
+    "symptomsShort": "संबंध में दर्द",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.33,
+      "aleatoric": 0.46,
+      "total": 0.79,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "superficial_subtle"
+  },
+  {
+    "id": "SR-0039",
+    "age": 31,
+    "symptomsShort": "painful periods, pain with sex",
+    "triage": "rescan",
+    "uncertainty": {
+      "epistemic": 0.11,
+      "aleatoric": 0.16,
+      "total": 0.27,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "inadequate_scan"
+  },
+  {
+    "id": "SR-0040",
+    "age": 25,
+    "symptomsShort": "माहवारी में दर्द, लगातार श्रोणि दर्द",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.46,
+      "aleatoric": 0.26,
+      "total": 0.72,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_epistemic"
+  },
+  {
+    "id": "SR-0041",
+    "age": 41,
+    "symptomsShort": "painful periods, pain with sex",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.17,
+      "aleatoric": 0.24,
+      "total": 0.41,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "modality_conflict"
+  },
+  {
+    "id": "SR-0042",
+    "age": 35,
+    "symptomsShort": "माहवारी में दर्द, लगातार श्रोणि दर्द",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.45,
+      "aleatoric": 0.24,
+      "total": 0.69,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_epistemic"
+  },
+  {
+    "id": "SR-0043",
+    "age": 26,
+    "symptomsShort": "pain with sex, trouble conceiving",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.09,
+      "aleatoric": 0.23,
+      "total": 0.32,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0044",
+    "age": 24,
+    "symptomsShort": "संबंध में दर्द",
+    "triage": "no_flag",
+    "uncertainty": {
+      "epistemic": 0.2,
+      "aleatoric": 0.18,
+      "total": 0.38,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "no_flag"
+  },
+  {
+    "id": "SR-0045",
+    "age": 40,
+    "symptomsShort": "pain with sex, chronic pelvic pain",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.19,
+      "aleatoric": 0.26,
+      "total": 0.45,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  },
+  {
+    "id": "SR-0046",
+    "age": 30,
+    "symptomsShort": "पेशाब में तकलीफ",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.15,
+      "aleatoric": 0.49,
+      "total": 0.64,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_aleatoric"
+  },
+  {
+    "id": "SR-0047",
+    "age": 36,
+    "symptomsShort": "painful periods, chronic pelvic pain",
+    "triage": "refer_uncertain",
+    "uncertainty": {
+      "epistemic": 0.15,
+      "aleatoric": 0.59,
+      "total": 0.74,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "high_aleatoric"
+  },
+  {
+    "id": "SR-0048",
+    "age": 43,
+    "symptomsShort": "लगातार श्रोणि दर्द",
+    "triage": "refer_flagged",
+    "uncertainty": {
+      "epistemic": 0.08,
+      "aleatoric": 0.25,
+      "total": 0.33,
+      "method": "simulated"
+    },
+    "feedback": "none",
+    "archetype": "clear_flagged"
+  }
+]

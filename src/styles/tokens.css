@@ -1,0 +1,64 @@
+:root {
+  /* Surfaces */
+  --paper: #E9EDF0;        /* app background */
+  --surface: #F7F9FA;      /* reading surfaces: note, read panel, tables */
+  --viewer: #1D262D;       /* image field */
+  --viewer-raise: #2A353D; /* viewer controls */
+  --rule: #C5CDD3;         /* 1px dividers that encode structure */
+  --rule-strong: #8E9BA6;
+
+  /* Ink */
+  --ink: #16212A;
+  --ink-muted: #4F5E6A;    /* >= 6:1 on --surface */
+  --ink-on-viewer: #E4EAEE;
+
+  /* Signal and meaning */
+  --amber: #E3A21A;        /* look here: overlays, linked spans, pinned links */
+  --amber-ink: #7A4F00;    /* amber as text on light surfaces (>= 5.5:1) */
+  --amber-wash: #F6E3B4;   /* linked-span background on light surfaces */
+  --epistemic: #2F5D9E;    /* "model hasn't seen enough like this" */
+  --aleatoric: #94367A;    /* "case is inherently ambiguous" */
+  --confident: #2E7D5B;    /* used sparingly: within confident range, sensible */
+  --alert: #B3402F;        /* leakage warning, errors only */
+
+  /* Shape */
+  --radius-control: 2px;   /* buttons, inputs, chips */
+  --radius-float: 6px;     /* tooltips and popovers only */
+  /* Panels, tables, and viewer have no radius. */
+
+  /* Space: 4 px base */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  /* Typography */
+  --font-sans: "Atkinson Hyperlegible Next", "Noto Sans Devanagari", system-ui, sans-serif;
+
+  --text-title: 21px;
+  --text-heading: 17px;
+  --text-body: 16px;
+  --text-label: 16px;
+  --text-data: 15px;
+  --text-small: 14px;
+  --text-stage: 28px;
+
+  --lh-title: 28px;
+  --lh-heading: 24px;
+  --lh-body: 24px;
+  --lh-label: 22px;
+  --lh-data: 20px;
+  --lh-small: 20px;
+}
+
+:lang(hi) {
+  --lh-title: 34px;
+  --lh-heading: 30px;
+  --lh-body: 30px;
+  --lh-label: 28px;
+  --lh-data: 26px;
+  --lh-small: 24px;
+}

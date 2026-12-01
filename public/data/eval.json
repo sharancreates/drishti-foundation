@@ -1,0 +1,288 @@
+{
+  "generatedAt": "2026-12-01T13:11:17.646486+00:00",
+  "disclaimer": "Simulated. Validates methods, not clinical TVUS performance.",
+  "n": 48,
+  "reliability": {
+    "bins": [
+      {
+        "conf": 0.052,
+        "acc": 0.0,
+        "n": 24
+      },
+      {
+        "conf": 0.146,
+        "acc": 0.0,
+        "n": 47
+      },
+      {
+        "conf": 0.247,
+        "acc": 0.02,
+        "n": 51
+      },
+      {
+        "conf": 0.347,
+        "acc": 0.065,
+        "n": 31
+      },
+      {
+        "conf": 0.447,
+        "acc": 0.212,
+        "n": 33
+      },
+      {
+        "conf": 0.541,
+        "acc": 0.429,
+        "n": 14
+      },
+      {
+        "conf": 0.65,
+        "acc": 1.0,
+        "n": 4
+      },
+      {
+        "conf": 0.77,
+        "acc": 0.333,
+        "n": 9
+      },
+      {
+        "conf": 0.842,
+        "acc": 0.538,
+        "n": 26
+      },
+      {
+        "conf": 0.9,
+        "acc": 1.0,
+        "n": 1
+      }
+    ],
+    "ece": 0.078
+  },
+  "coverage": [
+    {
+      "target": 0.5,
+      "empirical": 0.383
+    },
+    {
+      "target": 0.55,
+      "empirical": 0.433
+    },
+    {
+      "target": 0.6,
+      "empirical": 0.45
+    },
+    {
+      "target": 0.65,
+      "empirical": 0.512
+    },
+    {
+      "target": 0.7,
+      "empirical": 0.571
+    },
+    {
+      "target": 0.75,
+      "empirical": 0.617
+    },
+    {
+      "target": 0.8,
+      "empirical": 0.642
+    },
+    {
+      "target": 0.85,
+      "empirical": 0.679
+    },
+    {
+      "target": 0.9,
+      "empirical": 0.829
+    },
+    {
+      "target": 0.95,
+      "empirical": 0.896
+    },
+    {
+      "target": 0.99,
+      "empirical": 0.921
+    }
+  ],
+  "conformalQuantiles": [
+    {
+      "coverage": 0.8,
+      "qhat": 0.52
+    },
+    {
+      "coverage": 0.9,
+      "qhat": 0.52
+    },
+    {
+      "coverage": 0.95,
+      "qhat": 0.558
+    }
+  ],
+  "riskCoverage": [
+    {
+      "deferred": 0.0,
+      "error": 0.15
+    },
+    {
+      "deferred": 0.1,
+      "error": 0.157
+    },
+    {
+      "deferred": 0.2,
+      "error": 0.146
+    },
+    {
+      "deferred": 0.3,
+      "error": 0.149
+    },
+    {
+      "deferred": 0.4,
+      "error": 0.174
+    },
+    {
+      "deferred": 0.5,
+      "error": 0.2
+    },
+    {
+      "deferred": 0.6,
+      "error": 0.24
+    },
+    {
+      "deferred": 0.7,
+      "error": 0.306
+    }
+  ],
+  "uncertaintyVsError": [
+    {
+      "bin": 1,
+      "errorRate": 0.333,
+      "n": 60
+    },
+    {
+      "bin": 2,
+      "errorRate": 0.055,
+      "n": 55
+    },
+    {
+      "bin": 3,
+      "errorRate": 0.033,
+      "n": 60
+    },
+    {
+      "bin": 4,
+      "errorRate": 0.169,
+      "n": 65
+    }
+  ],
+  "ablation": [
+    {
+      "model": "image_only",
+      "auc": {
+        "ovarian_endometrioma": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "deep_infiltrating": {
+          "mean": 0.97,
+          "lo": 0.915,
+          "hi": 1.0
+        },
+        "superficial_peritoneal": {
+          "mean": 0.724,
+          "lo": 0.352,
+          "hi": 1.0
+        },
+        "bowel": {
+          "mean": 0.807,
+          "lo": 0.479,
+          "hi": 1.0
+        },
+        "bladder": {
+          "mean": 0.719,
+          "lo": 0.333,
+          "hi": 1.0
+        }
+      },
+      "f1": {
+        "mean": 0.725,
+        "lo": 0.645,
+        "hi": 0.795
+      }
+    },
+    {
+      "model": "form_only",
+      "auc": {
+        "ovarian_endometrioma": {
+          "mean": 0.866,
+          "lo": 0.73,
+          "hi": 0.987
+        },
+        "deep_infiltrating": {
+          "mean": 0.804,
+          "lo": 0.658,
+          "hi": 0.921
+        },
+        "superficial_peritoneal": {
+          "mean": 0.747,
+          "lo": 0.468,
+          "hi": 0.957
+        },
+        "bowel": {
+          "mean": 0.8,
+          "lo": 0.63,
+          "hi": 0.94
+        },
+        "bladder": {
+          "mean": 0.622,
+          "lo": 0.383,
+          "hi": 0.915
+        }
+      },
+      "f1": {
+        "mean": 0.526,
+        "lo": 0.446,
+        "hi": 0.596
+      }
+    },
+    {
+      "model": "fused",
+      "auc": {
+        "ovarian_endometrioma": {
+          "mean": 0.945,
+          "lo": 0.882,
+          "hi": 0.99
+        },
+        "deep_infiltrating": {
+          "mean": 0.914,
+          "lo": 0.821,
+          "hi": 0.982
+        },
+        "superficial_peritoneal": {
+          "mean": 0.847,
+          "lo": 0.721,
+          "hi": 0.949
+        },
+        "bowel": {
+          "mean": 0.715,
+          "lo": 0.5,
+          "hi": 0.936
+        },
+        "bladder": {
+          "mean": 0.837,
+          "lo": 0.659,
+          "hi": 0.957
+        }
+      },
+      "f1": {
+        "mean": 0.609,
+        "lo": 0.529,
+        "hi": 0.679
+      }
+    }
+  ],
+  "stageQwk": {
+    "mean": 0.71,
+    "lo": 0.59,
+    "hi": 0.81
+  }
+}
